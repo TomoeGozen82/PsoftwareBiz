@@ -1,0 +1,33 @@
+[proxy]
+database = 5
+bind_address = "0.0.0.0:10808"
+null_route = false
+no_auth = false
+debug = true
+
+[upstreams]
+enabled = false
+file = "proxies.txt"
+chance = 1
+
+[proxy.protocols]
+http = true
+socks5 = true
+
+
+[proxy.networks]
+ipv4 = true
+ipv6 = true
+
+[network.ipv4]
+subnets = [
+    "95.155.172.0/21"
+]
+
+[network.ipv6]
+subnets = ["2a12:89c2::/29"]
+[redis]
+host = ""
+password = ""
+
+
